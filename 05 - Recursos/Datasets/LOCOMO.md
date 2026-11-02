@@ -27,3 +27,4 @@ Pone a prueba si el sistema de memoria es capaz de recordar preferencias del usu
 ## Papers que lo utilizan en la bóveda
 
 - [[chhikaraMem0BuildingProductionReady2025]] — Evaluación de Mem0 y Mem0g, demostrando un 26% de mejora relativa frente a baselines comerciales con un 90% menos de coste en tokens.
+- [[fangLightMemLightweightEfficient2026]] — Evaluación de LightMem, demostrando mejoras de hasta un 29.3% en precisión con una reducción de hasta 117× en consumo de tokens en tiempo de inferencia.

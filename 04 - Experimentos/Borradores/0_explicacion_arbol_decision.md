@@ -12,3 +12,20 @@
 Problema:
 
 En la primera etapa se evalúa también de forma directa el conocimineto medico del modelo. Esto podria interferir con la evaluacion de como de bien guarda el modelo la informacion
+
+La forma de matchear las entidades en el dataset con lo que considera guardar el modelo. 
+	Por similitud no es fiable, llm as a judge?
+
+No tenemos el resultado real, complicado perdirle el modelo que haga el razonamiento para cada rama
+
+
+Actualizaicion:
+
+Pasar caso clínico con aproximacion y preguntar por diagnostico diferencial
+
+Luego pedir exploraciones
+
+Luego pedir pruebas complementarias
+
+
+

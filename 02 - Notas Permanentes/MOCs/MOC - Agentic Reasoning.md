@@ -74,6 +74,7 @@ fecha_creacion: "2026-09-22"
 - [[Dynamic Cheatsheet]] — Test-time learning con chuletas auto-curadas
 - [[ARIA]] — Agente adaptativo con test-time learning y human-in-the-loop
 - [[A-MEM]] — Memoria agéntica auto-organizada basada en principios de Zettelkasten
+- [[LightMem]] — Memoria ligera inspirada en Atkinson-Shiffrin con sleep-time update
 - [[MSM-Mem]] — Memoria médica multimodal estructurada (semántica, episódica, visual)
 - [[Memoria a Largo Plazo (Long-term Memory)]]
 - [[Retrieval Augmented Generation (RAG)]]
@@ -121,6 +122,7 @@ fecha_creacion: "2026-09-22"
 - [[jabinMSMMemUniversalMedical2019]] — MSM-Mem: memoria médica multimodal estructurada (Jabin et al., 2019)
 - [[yaoReActSynergizingReasoning2023]] — ReAct: sinergia de razonamiento y acción en LLMs (Yao et al., 2023)
 - [[xuAMEMAgenticMemory2025]] — A-MEM: memoria agéntica estructurada estilo Zettelkasten (Xu et al., 2025)
+- [[fangLightMemLightweightEfficient2026]] — LightMem: memoria ligera y eficiente inspirada en Atkinson-Shiffrin (Fang et al., 2026)
 - [[shaoYourAgentMay2026]] — Misevolution: riesgos emergentes en agentes auto-evolutivos (Shao et al., 2026)
 - [[weiEvoMemoryBenchmarkingLLM2026]] — Evo-Memory: benchmark para memoria auto-evolutiva (Wei et al., 2026)
 - [[rasmussenZepTemporalKnowledge2025]] — Zep: arquitectura de grafo de conocimiento temporal (Rasmussen et al., 2025)
@@ -179,5 +181,6 @@ fecha_creacion: "2026-09-22"
 ### Datasets y Benchmarks de Razonamiento Agéntico y Memoria
 - [[Evo-Memory-Benchmark]] — Benchmark de secuencias continuas de tareas y memoria auto-evolutiva
 - [[LOCOMO]] — Benchmark de memoria conversacional a largo plazo
+- [[LongMemEval]] — Benchmark de memoria a largo plazo y razonamiento temporal en múltiples sesiones
 - [[ALFWorld]] — Toma de decisiones interactiva en entornos embodied de texto
 - [[HotpotQA]] — Preguntas y respuestas con razonamiento multi-salto sobre Wikipedia

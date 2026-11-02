@@ -7,12 +7,12 @@
 3. Proponer arquitectura de memoria
 	1. Empezar con una memoria simple en texto plano para pruebas
 	2. Mas tarde poner alomejor un KG con timestamps
-	3. Memoria a corto y largo plazo (?)
+	3. Memoria a corto y largo plazo (corto - el caso clinico / largo - pubmed full)
+	4. Corto - Chat original / Largo - Memoria
 4. Definir un baseline para la evaluacion
-	1. LLM in-context zero-shot
-	2. LLM in-context few-shot
-	3. Agente con memoria simple (texto plano)
-	4. Agente con KG
+	1. LLM full-text 
+	2. Agente con memoria simple (texto plano)
+	3. Agente con KG
 
 
 Si tengo tiempo de sobra
