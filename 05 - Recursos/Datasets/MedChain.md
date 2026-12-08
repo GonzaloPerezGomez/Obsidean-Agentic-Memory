@@ -1,13 +1,13 @@
 ---
-titulo: "MedChain"
+titulo: MedChain
 tags:
   - dataset
   - recurso
   - clinical
   - multimodal
   - sequential
-fuente: "https://github.com/ZhuohanGe/ClinicalAgents-Code"
-fecha_creacion: "2026-10-22"
+fuente: https://github.com/ljwztc/MedChain
+fecha_creacion: 2026-10-22
 ---
 
 # MedChain
@@ -36,6 +36,7 @@ A diferencia de los benchmarks estáticos de opción múltiple, MedChain obliga 
 - **Tamaño:** 12.163 casos clínicos.
 - **Modalidad:** Multimodal (Texto clínico + Imágenes médicas).
 - **Formato:** Pipeline dependiente de 5 etapas.
+- Idioma: Chino
 
 ## Papers que lo utilizan en la bóveda
 

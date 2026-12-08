@@ -1,12 +1,13 @@
 ---
-titulo: "MedDG"
+titulo: MedDG
 tags:
   - dataset
   - recurso
   - clinical
   - dialogue
-fuente: "https://github.com/Liu-Yi-Zhuo/MedDG"
-fecha_creacion: "2026-10-22"
+fuente: https://github.com/lwgkzl/MedDG
+fecha_creacion: 2026-10-22
+paper: https://arxiv.org/pdf/2010.07497
 ---
 
 # MedDG
@@ -22,6 +23,7 @@ Simula el interrogatorio clínico donde el paciente describe síntomas iniciales
 - **Tamaño:** 17.864 conversaciones de consulta médica con más de 385.000 turnos de diálogo.
 - **Categorías:** 12 enfermedades gastrointestinales comunes y 160 entidades clínicas anotadas (síntomas, pruebas, patologías).
 - **Modalidad:** Diálogo clínico en texto.
+- Idioma: Chino
 
 ## Papers que lo utilizan en la bóveda
 
